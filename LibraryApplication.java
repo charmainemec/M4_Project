@@ -1,5 +1,5 @@
 //package ph.com.bpi.m2project2;
-package M4_Project_Grp2;
+package m4_group2_project1;
 
 import java.util.Scanner;
 import java.util.Queue;
