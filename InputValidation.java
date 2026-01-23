@@ -1,4 +1,4 @@
-package m4_group2_project1;;
+package m4_group2_project1;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;
@@ -8,12 +8,14 @@ public final class InputValidation {
     private InputValidation() { }
 
     // Added: Reads an int from Scanner. If non-numeric, throws "Invalid Selection."
-    public static int requireInt(Scanner sc) throws Exception {
+    public static int requireInt(Scanner sc) throws NonNumericException {
         try {
             return sc.nextInt();
         } catch (InputMismatchException e) {
-            sc.nextLine(); // Added: clear the invalid token from buffer
-            throw new Exception("Invalid Selection."); // Added: as requested
+             // Added: clear the invalid token from buffer
+        	sc.nextLine();
+            throw new NonNumericException("Input should be numeric."); // Added: as requested
+            
         }
     }
 

@@ -123,7 +123,7 @@ import org.slf4j.LoggerFactory;
                 }
             }
             if (listbook.isEmpty() && (loans == null || loans.isEmpty())) {
-                System.out.println("Nothing to display.");
+            	log.info("Nothing to display.");
             }
         } catch (NullPointerException npe) {
             log.warn("Attempted to display books but library or loans was null", npe);
@@ -146,7 +146,7 @@ import org.slf4j.LoggerFactory;
                 found = true;
             }
             if (!found) {
-                System.out.println("Nothing to display.");
+            	log.info("Nothing to display.");
             }
         } catch (Exception e) {
             log.error("Error displaying available books", e);
@@ -160,7 +160,7 @@ import org.slf4j.LoggerFactory;
         try {
             LinkedList<Loan> loans = library.getLoans();
             if (loans == null || loans.isEmpty()) {
-                System.out.println("Nothing to display.");
+            	log.info("Nothing to display.");
                 return;
             }
             for (Loan loan : loans) {
@@ -224,7 +224,7 @@ import org.slf4j.LoggerFactory;
         try { 
             LinkedList<Loan> currentLoans = library.getLoans();
             if (currentLoans == null || currentLoans.isEmpty()) {
-                System.out.println("Nothing to return.");
+            	log.info("Nothing to return.");
                 return; 
             }
 
