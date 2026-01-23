@@ -1,5 +1,5 @@
 //package ph.com.bpi.m2project2;
-package m3project1;
+package M4_Project_Grp2;
 public class User {
 	//Name of User
     private String name;

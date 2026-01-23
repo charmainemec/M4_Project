@@ -1,4 +1,5 @@
-package m3project1;
+//package ph.com.bpi.m2project2;
+package M4_Project_Grp2;
 
 public abstract class Book {
 
